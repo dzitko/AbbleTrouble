@@ -2145,7 +2145,7 @@ export class Game {
       accumulate(spawn.size);
     });
 
-    return this.hardcoreMode ? total * 0.8 : total;
+    return this.hardcoreMode ? total * 0.65 : total;
   }
 
   private renderCountdown(): void {
@@ -2737,7 +2737,7 @@ export class Game {
   }
 
   private getPowerupDropChance(): number {
-    return this.hardcoreMode ? POWER_UP_DROP_RATE * 0.5 : POWER_UP_DROP_RATE;
+    return this.hardcoreMode ? 0.05 : POWER_UP_DROP_RATE;
   }
 
   private updateDroppedPowerups(dt: number): void {
